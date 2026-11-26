@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="棕竹材质示意">
+  <defs>
+    <linearGradient id="palm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3d3024"/>
+      <stop offset="0.4" stop-color="#5a4633"/>
+      <stop offset="0.68" stop-color="#4b392a"/>
+      <stop offset="1" stop-color="#2e241a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#241c14"/>
+  <rect x="40" y="0" width="120" height="200" fill="url(#palm)"/>
+  <g stroke="#8c7250" stroke-opacity="0.28" stroke-width="1">
+    <line x1="52" y1="0" x2="50" y2="200"/>
+    <line x1="62" y1="0" x2="60" y2="200"/>
+    <line x1="72" y1="0" x2="71" y2="200"/>
+    <line x1="84" y1="0" x2="83" y2="200"/>
+    <line x1="96" y1="0" x2="96" y2="200"/>
+    <line x1="108" y1="0" x2="109" y2="200"/>
+    <line x1="120" y1="0" x2="122" y2="200"/>
+    <line x1="132" y1="0" x2="135" y2="200"/>
+    <line x1="146" y1="0" x2="149" y2="200"/>
+  </g>
+  <g stroke="#a68a62" stroke-opacity="0.35" stroke-width="1">
+    <path d="M46 68 Q100 74 154 68" fill="none"/>
+    <path d="M46 150 Q100 156 154 150" fill="none"/>
+  </g>
+  <g fill="#1a130d" opacity="0.5">
+    <path d="M46 64 Q100 70 154 64 L154 68 Q100 74 46 68 Z" />
+    <path d="M46 146 Q100 152 154 146 L154 150 Q100 156 46 150 Z" />
+  </g>
+</svg>

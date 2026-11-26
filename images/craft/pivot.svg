@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="paper3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e6"/>
+      <stop offset="1" stop-color="#ede4cf"/>
+    </linearGradient>
+    <radialGradient id="metal" cx=".35" cy=".3" r=".9">
+      <stop offset="0" stop-color="#f2f2f4"/>
+      <stop offset=".55" stop-color="#c8c8cc"/>
+      <stop offset="1" stop-color="#8e8e96"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#paper3)"/>
+  <!-- 骨端聚拢示意 -->
+  <g stroke="#a5794a" stroke-width="14" stroke-linecap="round" opacity=".8">
+    <line x1="300" y1="248" x2="180" y2="104"/>
+    <line x1="300" y1="248" x2="252" y2="86"/>
+    <line x1="300" y1="248" x2="348" y2="86"/>
+    <line x1="300" y1="248" x2="420" y2="104"/>
+  </g>
+  <!-- 扇钉特写（放大圈） -->
+  <circle cx="300" cy="256" r="86" fill="#f3ecda" stroke="#c9a962" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="300" cy="256" r="62" fill="url(#metal)" stroke="#6b5842" stroke-width="2.5"/>
+  <circle cx="300" cy="256" r="30" fill="none" stroke="#9a9aa2" stroke-width="2" opacity=".7"/>
+  <circle cx="282" cy="236" r="10" fill="#ffffff" opacity=".65"/>
+  <circle cx="300" cy="256" r="8" fill="#8e8e96"/>
+  <!-- 引线 -->
+  <g stroke="#8a7555" stroke-width="1.2">
+    <line x1="362" y1="256" x2="470" y2="256"/>
+    <line x1="238" y1="256" x2="130" y2="256"/>
+  </g>
+  <text x="478" y="261" font-size="14" fill="#4a3826" font-family="serif">铜钉</text>
+  <text x="86" y="261" font-size="14" fill="#4a3826" text-anchor="end" font-family="serif">骨孔</text>
+  <text x="300" y="416" font-size="15" fill="#8a7555" text-anchor="middle" letter-spacing="4" font-family="serif">扇钉 · 连接之间的巧思</text>
+  <text x="300" y="436" font-size="10" fill="#b5a482" text-anchor="middle" letter-spacing="2" font-family="serif">示意图 · 待替换实拍素材</text>
+</svg>

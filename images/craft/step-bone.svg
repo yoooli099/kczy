@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e6"/><stop offset="1" stop-color="#ede4cf"/>
+    </linearGradient>
+    <linearGradient id="strip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99a5e"/><stop offset="1" stop-color="#9a6a34"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#p2)"/>
+  <!-- 工作台 -->
+  <rect x="90" y="300" width="420" height="18" rx="4" fill="#8a7555" opacity=".55"/>
+  <rect x="110" y="318" width="16" height="70" fill="#8a7555" opacity=".45"/>
+  <rect x="474" y="318" width="16" height="70" fill="#8a7555" opacity=".45"/>
+  <!-- 骨条 -->
+  <g>
+    <rect x="140" y="270" width="230" height="12" rx="6" fill="url(#strip)" stroke="#7a4f22" stroke-width="1.5"/>
+    <rect x="160" y="248" width="230" height="12" rx="6" fill="url(#strip)" stroke="#7a4f22" stroke-width="1.5"/>
+    <rect x="150" y="226" width="230" height="12" rx="6" fill="url(#strip)" stroke="#7a4f22" stroke-width="1.5"/>
+  </g>
+  <!-- 刀具 -->
+  <path d="M400 130 L488 176 L470 208 L386 160 Z" fill="#b9b9c0" stroke="#6b5842" stroke-width="2"/>
+  <path d="M386 160 L360 214 L344 200 L372 150 Z" fill="#6b5842" stroke="#54432e" stroke-width="1.5"/>
+  <!-- 刨花 -->
+  <g fill="none" stroke="#c99a5e" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M200 200 q14 -14 28 0 q-14 12 -28 0"/>
+    <path d="M258 190 q14 -14 28 0 q-14 12 -28 0"/>
+    <path d="M230 172 q12 -12 24 0 q-12 10 -24 0"/>
+  </g>
+  <circle cx="420" cy="170" r="34" fill="none" stroke="#a8322d" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="420" y="176" font-size="16" fill="#a8322d" text-anchor="middle" font-family="serif">②</text>
+  <text x="300" y="424" font-size="15" fill="#8a7555" text-anchor="middle" letter-spacing="4" font-family="serif">制骨 · 劈削打磨成骨</text>
+</svg>

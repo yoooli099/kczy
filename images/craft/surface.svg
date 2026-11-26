@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e6"/>
+      <stop offset="1" stop-color="#ede4cf"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c9a4" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#f3ecd9" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d9c9a4" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#paper)"/>
+  <!-- 扇面弧形 -->
+  <path d="M110 350 A190 190 0 0 1 490 350 L462 342 A160 160 0 0 0 138 342 Z" fill="#e7dbc0" stroke="#6b5842" stroke-width="2.5"/>
+  <path d="M138 342 A160 160 0 0 1 462 342 L440 334 A138 138 0 0 0 160 334 Z" fill="url(#fold)"/>
+  <!-- 折痕 -->
+  <g stroke="#c3ae84" stroke-width="1.2" opacity=".8">
+    <line x1="300" y1="152" x2="300" y2="345"/>
+    <line x1="257" y1="160" x2="222" y2="345"/>
+    <line x1="343" y1="160" x2="378" y2="345"/>
+    <line x1="215" y1="178" x2="152" y2="345"/>
+    <line x1="385" y1="178" x2="448" y2="345"/>
+  </g>
+  <!-- 水墨远山 -->
+  <path d="M195 300 Q232 236 268 292 Q300 240 336 296 Q368 258 400 300"
+        fill="none" stroke="#4a3826" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <path d="M205 306 Q260 276 310 306 Q360 280 396 306" fill="#4a3826" opacity=".12"/>
+  <!-- 红日 -->
+  <circle cx="386" cy="226" r="15" fill="#a8322d" opacity=".8"/>
+  <!-- 印章 -->
+  <rect x="408" y="286" width="22" height="22" rx="2" fill="#a8322d" opacity=".9"/>
+  <text x="419" y="302" font-size="13" fill="#f7f2e6" text-anchor="middle" font-family="serif">扇</text>
+  <text x="300" y="416" font-size="15" fill="#8a7555" text-anchor="middle" letter-spacing="4" font-family="serif">扇面 · 方寸之间的艺术</text>
+  <text x="300" y="436" font-size="10" fill="#b5a482" text-anchor="middle" letter-spacing="2" font-family="serif">示意图 · 待替换实拍素材</text>
+</svg>

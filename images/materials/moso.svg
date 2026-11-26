@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="毛竹材质示意">
+  <defs>
+    <linearGradient id="moso" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9a267"/>
+      <stop offset="0.35" stop-color="#d6c58f"/>
+      <stop offset="0.62" stop-color="#c9b578"/>
+      <stop offset="1" stop-color="#a88f57"/>
+    </linearGradient>
+    <linearGradient id="mosoLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fa06a" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#e8dfb9" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c8a53" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#8f7c59"/>
+  <rect x="46" y="0" width="108" height="200" fill="url(#moso)"/>
+  <rect x="46" y="0" width="108" height="200" fill="url(#mosoLight)"/>
+  <g stroke="#7c6338" stroke-opacity="0.25" stroke-width="1">
+    <line x1="62" y1="0" x2="58" y2="200"/>
+    <line x1="82" y1="0" x2="80" y2="200"/>
+    <line x1="103" y1="0" x2="104" y2="200"/>
+    <line x1="124" y1="0" x2="127" y2="200"/>
+    <line x1="142" y1="0" x2="146" y2="200"/>
+  </g>
+  <g fill="none" stroke="#6f5831" stroke-width="4">
+    <path d="M46 56 Q100 66 154 56" />
+    <path d="M46 142 Q100 152 154 142" />
+  </g>
+  <g fill="#e6d8a8" opacity="0.55">
+    <path d="M46 52 Q100 62 154 52 L154 56 Q100 66 46 56 Z" />
+    <path d="M46 138 Q100 148 154 138 L154 142 Q100 152 46 142 Z" />
+  </g>
+</svg>

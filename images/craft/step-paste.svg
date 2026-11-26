@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="p4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e6"/><stop offset="1" stop-color="#ede4cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#p4)"/>
+  <!-- 扇面纸样（折叠状） -->
+  <path d="M150 320 L182 150 L214 320 L246 150 L278 320 L310 150 L342 320 L374 150 L406 320 L378 340 L178 340 Z"
+        fill="#f3ecd9" stroke="#c3ae84" stroke-width="2"/>
+  <!-- 糊刷 -->
+  <g transform="rotate(-28 420 180)">
+    <rect x="404" y="70" width="16" height="96" rx="6" fill="#8a7555"/>
+    <path d="M398 166 h28 l-5 46 h-18 Z" fill="#e7dbc0" stroke="#c3ae84" stroke-width="1.5"/>
+  </g>
+  <!-- 浆糊碗 -->
+  <path d="M120 372 q40 30 84 0 q-8 -26 -42 -26 q-34 0 -42 26 Z" fill="#e7dbc0" stroke="#8a7555" stroke-width="2"/>
+  <ellipse cx="162" cy="348" rx="40" ry="9" fill="#f7f2e6" stroke="#8a7555" stroke-width="1.5"/>
+  <!-- 粘合轨迹 -->
+  <path d="M232 200 q60 -22 122 6" fill="none" stroke="#c9a962" stroke-width="3" stroke-dasharray="7 6"/>
+  <circle cx="294" cy="196" r="30" fill="none" stroke="#a8322d" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="294" y="202" font-size="16" fill="#a8322d" text-anchor="middle" font-family="serif">④</text>
+  <text x="300" y="416" font-size="15" fill="#8a7555" text-anchor="middle" letter-spacing="4" font-family="serif">糊面 · 折粘宣纸成面</text>
+</svg>
